@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.tab-item {
+  list-style-type: none;
+}
+.button {
+  color: #7b8794;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid #dfe2e5;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: 6px;
+  background-color: transparent;
+  outline: none;
+  cursor: pointer;
+  height: 100px;
+  width: 290px;
+}
